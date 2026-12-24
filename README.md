@@ -32,6 +32,13 @@ Text analysis for SEO, spell check, image to text (OCR) and a password generator
 Students learn a language through films. The teacher marks phrases in the video, students write what they hear, and the answers arrive live. I designed and built the full product.
 `Laravel 13` `Vue 3` `TypeScript` `PostgreSQL` `Redis` `WebSockets` `Docker`
 
+### Architecture planner for web systems (my own product, in development)
+
+<img src="assets/architecture-planner.jpg" width="720" alt="The builder: a Laravel scheme on DigitalOcean with findings from the rule engine">
+
+Draw a system from a catalog of blocks and get a review of it: missing and risky parts with sources, the load limit and the bottleneck. More is built: a cost comparison between providers, a report for the client, Terraform export and an MCP endpoint for AI assistants. I design it and build it with Claude Code agents.
+`React 19` `React Flow` `TypeScript` `Vite` `Hono` `Node.js 24` `PostgreSQL` `MCP` `Docker` `GitHub Actions`
+
 ### Client products
 
 | Product | What I did | Stack |
